@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Page Not Found — Shashwat Sahu</title>
+  <meta name="robots" content="noindex" />
+  <style>
+    :root {
+      --bg: #F6F3EC;
+      --surface: #FCFBF7;
+      --ink: #15171B;
+      --ink-muted: #4A515E;
+      --rule: #D6D1C4;
+      --accent: #1847D6;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0F1217;
+        --surface: #151A22;
+        --ink: #EEF0F4;
+        --ink-muted: #B0B7C4;
+        --rule: #262E3B;
+        --accent: #749CFF;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+      background-color: var(--bg);
+      background-image:
+        linear-gradient(to right, rgba(128, 128, 128, 0.08) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(128, 128, 128, 0.08) 1px, transparent 1px);
+      background-size: 40px 40px;
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+    main {
+      max-width: 560px;
+      width: 100%;
+      padding: 40px;
+      background: var(--surface);
+      border: 1px solid var(--rule);
+      position: relative;
+    }
+    .mono {
+      font-family: ui-monospace, "Cascadia Mono", "SFMono-Regular", Menlo, Consolas, monospace;
+      font-size: 0.78rem;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin: 0 0 18px;
+    }
+    h1 {
+      font-family: Georgia, "Iowan Old Style", "Palatino Linotype", serif;
+      font-size: clamp(2.2rem, 5vw, 3.2rem);
+      font-weight: 400;
+      line-height: 1.08;
+      margin: 0 0 16px;
+    }
+    p {
+      color: var(--ink-muted);
+      line-height: 1.6;
+      margin: 0 0 28px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 20px;
+      background: var(--ink);
+      color: var(--surface);
+      text-decoration: none;
+      font-size: 0.95rem;
+      font-weight: 500;
+      border-radius: 2px;
+      transition: background-color 180ms ease;
+    }
+    .btn:hover, .btn:focus-visible {
+      background: var(--accent);
+      outline: 2px solid var(--accent);
+      outline-offset: 3px;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="mono">ERROR 404 // INDEX MISSING</p>
+    <h1>This field note could not be found.</h1>
+    <p>The page you requested may have moved or does not exist. Return to the main portfolio index to explore Shashwat Sahu’s projects, experience, and contact details.</p>
+    <a class="btn" href="/ShashwatPortfolio/">
+      <span aria-hidden="true">←</span>
+      <span>Back to portfolio</span>
+    </a>
+  </main>
+</body>
+</html>
